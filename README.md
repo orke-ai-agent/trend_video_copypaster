@@ -17,6 +17,11 @@ Prompt-first Node.js API service that:
 - OpenAI `gpt-5.4-mini` for frame research
 - OpenAI `gpt-5.1` for final script generation
 
+## Docs
+
+- [Internal intake and output guide](/Users/ruslan/ideas/VIDEO_TRENDING_COPY_AGENT/docs/INGEST_AND_OUTPUT.md)
+- [API documentation](/Users/ruslan/ideas/VIDEO_TRENDING_COPY_AGENT/docs/API.md)
+
 ## Run
 
 ```bash
